@@ -1,1 +1,1 @@
-nothing
+Welcome to the vs Stupid wiki! here we talk about crap, stupid and illegal things. Enjoy!
